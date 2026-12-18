@@ -74,4 +74,4 @@ Environment variables: `PORT`, `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `CLI
 ## Live links
 - Backend:'<https://content-workflow-backend-5xso.onrender.com>'
 - Frontend: _add your link here_
-- Frontend repository: _add your link here_
+- Frontend repository: '<https://github.com/vikash-vlr/Content-workflow-frontend>'
