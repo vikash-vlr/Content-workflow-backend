@@ -72,6 +72,6 @@ Environment variables: `PORT`, `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `CLI
 - Set env vars `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `CLIENT_URL` (the deployed frontend URL).
 
 ## Live links
-- Backend: _add your link here_
+- Backend:'<https://content-workflow-backend-5xso.onrender.com>'
 - Frontend: _add your link here_
 - Frontend repository: _add your link here_
